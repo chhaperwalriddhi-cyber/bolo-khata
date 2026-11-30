@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b5d3b">
+  <title>Bolo Khata – बोलो खाता</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">बोलो खाता · Bolo Khata</p>
+      <h1 id="shop">Pooja Dryfruits and Spices</h1>
+    </div>
+    <label class="lang">
+      <span class="sr">Language</span>
+      <select id="lang">
+        <option value="hi">हिन्दी / Hinglish</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+
+  <section class="total" aria-live="polite">
+    <span>कुल उधार · Total udhaar</span>
+    <strong id="total">₹0</strong>
+  </section>
+
+  <main>
+    <section class="talk">
+      <button id="mic" class="mic" data-state="idle" aria-label="Tap and speak">
+        <svg viewBox="0 0 24 24" width="56" height="56" aria-hidden="true">
+          <path fill="currentColor" d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4Zm-6-4a1 1 0 0 0-2 0 8 8 0 0 0 7 7.94V21H8a1 1 0 0 0 0 2h8a1 1 0 0 0 0-2h-3v-2.06A8 8 0 0 0 20 11a1 1 0 0 0-2 0 6 6 0 0 1-12 0Z"/>
+        </svg>
+      </button>
+      <p id="state" class="state">माइक दबाइए और बोलिए</p>
+      <p id="heard" class="heard" aria-live="polite"></p>
+      <ul id="log" class="log" aria-live="polite"></ul>
+    </section>
+
+    <section>
+      <h2>ऐसे बोलिए · Try saying</h2>
+      <div id="chips" class="chips"></div>
+      <details class="typed">
+        <summary>Type instead (for testing without a mic)</summary>
+        <form id="typed">
+          <input id="typedText" type="text" autocomplete="off" placeholder="Soni ke naam 400 rupaye likh do">
+          <button type="submit">Send</button>
+        </form>
+      </details>
+    </section>
+
+    <section>
+      <h2>ग्राहक · Customers</h2>
+      <ul id="customers" class="cards"></ul>
+    </section>
+
+    <section>
+      <h2>आज की एंट्री · Recent entries</h2>
+      <ul id="entries" class="entries"></ul>
+      <button id="reset" class="link">Reset demo data</button>
+    </section>
+  </main>
+
+  <script src="src/parser.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
